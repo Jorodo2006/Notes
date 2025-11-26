@@ -1,0 +1,22 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI/NotesApp.uss?fileID=7433441132597879392&amp;guid=ec3059153a403ad4ba1e98d6c0231a05&amp;type=3#NotesApp" />
+    <ui:VisualElement name="Root" style="flex-grow: 1; background-color: rgb(238, 217, 158);">
+        <ui:Label text="Notes App&#10;" name="Title" style="-unity-text-align: upper-center; border-top-width: 2px; border-right-width: 2px; border-bottom-width: 2px; border-left-width: 2px; border-top-left-radius: 0; border-top-right-radius: 0; border-bottom-right-radius: 0; border-bottom-left-radius: 0; border-left-color: rgb(0, 0, 0); border-right-color: rgb(0, 0, 0); border-top-color: rgb(0, 0, 0); border-bottom-color: rgb(0, 0, 0); margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0;" />
+        <ui:VisualElement name="MainContainer" style="flex-grow: 1; flex-direction: row;">
+            <ui:VisualElement name="leftPanel" style="flex-grow: 1; justify-content: center; position: relative;">
+                <ui:VisualElement name="formContainer" style="flex-grow: 0; flex-direction: column;">
+                    <ui:TextField label="Titol" placeholder-text="filler text" name="name" style="flex-direction: column; white-space: normal;" />
+                    <ui:TextField label="Nota" placeholder-text="filler text" name="note" style="flex-direction: column; height: 150px; justify-content: flex-start; align-items: stretch; flex-grow: 0; white-space: normal;" />
+                    <ui:Button text="Afegir nota" name="Afegir" />
+                </ui:VisualElement>
+                <ui:VisualElement style="flex-grow: 1;">
+                    <ui:ListView name="notesListContainer" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="rightPanel" style="flex-grow: 1; align-items: stretch; align-self: auto; align-content: auto; justify-content: space-evenly;">
+                <ui:Label text="Selecciona una nota&#10;" name="detailTitleLabel" style="-unity-text-align: upper-center;" />
+                <ui:Label text="&#10;" name="detailTextLabel" style="-unity-text-align: upper-center;" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
